@@ -1,4 +1,0 @@
-# Banco de dados local e cache Python
-*.db
-*.sqlite
-__pycache__/

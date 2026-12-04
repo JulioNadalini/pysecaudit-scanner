@@ -1,0 +1,15 @@
+# Ambiente virtual e cache Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Cache de testes e cobertura
+.pytest_cache/
+
+# Banco de dados local e variáveis de ambiente
+*.db
+*.sqlite
+.env
+
+# Arquivos do sistema macOS
+.DS_Store
